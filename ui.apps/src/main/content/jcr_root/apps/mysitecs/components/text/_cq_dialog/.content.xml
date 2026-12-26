@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jcr:root
+        xmlns:sling="http://sling.apache.org/jcr/sling/1.0"
+        xmlns:jcr="http://www.jcp.org/jcr/1.0"
+        xmlns:nt="http://www.jcp.org/jcr/nt/1.0"
+        jcr:primaryType="nt:unstructured"
+        jcr:title="Custom Text"
+        sling:resourceType="cq/gui/components/authoring/dialog">
+
+    <content
+            jcr:primaryType="nt:unstructured"
+            sling:resourceType="granite/ui/components/coral/foundation/container">
+
+        <items jcr:primaryType="nt:unstructured">
+            <text
+                    jcr:primaryType="nt:unstructured"
+                    sling:resourceType="cq/gui/components/authoring/dialog/richtext"
+                    name="./text"
+                    fieldLabel="Text Message"
+                    useFixedInlineToolbar="{Boolean}true">
+
+                <rtePlugins jcr:primaryType="nt:unstructured">
+
+                    <edit
+                            jcr:primaryType="nt:unstructured"
+                            features="cut,copy,paste-default,paste-plaintext,paste-wordhtml"/>
+
+                    <findreplace
+                            jcr:primaryType="nt:unstructured"
+                            features="find,replace"/>
+
+                    <format
+                            jcr:primaryType="nt:unstructured"
+                            features="bold,italic,underline"/>
+
+                    <justify
+                            jcr:primaryType="nt:unstructured"
+                            features="justifyleft,justifycenter,justifyright"/>
+
+                    <links
+                            jcr:primaryType="nt:unstructured"
+                            features="modifylink,unlink,anchor"/>
+
+                    <lists
+                            jcr:primaryType="nt:unstructured"
+                            features="ordered,unordered,indent,outdent"/>
+
+                    <misctools
+                            jcr:primaryType="nt:unstructured"
+                            features="specialchars,sourceedit"/>
+
+                    <paraformat
+                            jcr:primaryType="nt:unstructured"
+                            features="paraformat">
+                        <formats jcr:primaryType="nt:unstructured">
+                            <paragraph
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Paragraph"
+                                    tag="p"/>
+                            <heading1
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 1"
+                                    tag="h1"/>
+                            <heading2
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 2"
+                                    tag="h2"/>
+                            <heading3
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 3"
+                                    tag="h3"/>
+                            <heading4
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 4"
+                                    tag="h4"/>
+                            <heading5
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 5"
+                                    tag="h5"/>
+                            <heading6
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Heading 6"
+                                    tag="h6"/>
+                            <blockquote
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Quote"
+                                    tag="blockquote"/>
+                            <preformatted
+                                    jcr:primaryType="nt:unstructured"
+                                    description="Preformatted"
+                                    tag="pre"/>
+                        </formats>
+                    </paraformat>
+
+                    <spellcheck
+                            jcr:primaryType="nt:unstructured"
+                            features="checktext"/>
+
+                    <styles
+                            jcr:primaryType="nt:unstructured"
+                            features="*"/>
+
+                    <subsuperscript
+                            jcr:primaryType="nt:unstructured"
+                            features="subscript,superscript"/>
+
+                    <table
+                            jcr:primaryType="nt:unstructured"
+                            features="table,removetable,insertrow,removerow,insertcolumn,removecolumn,cellprops,mergecells,splitcell,selectrow,selectcolumns">
+                        <hiddenHeaderConfig
+                                jcr:primaryType="nt:unstructured"
+                                hiddenHeaderClassName="cq-wcm-foundation-aria-visuallyhidden"/>
+                    </table>
+
+                    <undo
+                            jcr:primaryType="nt:unstructured"
+                            features="undo,redo"/>
+
+                </rtePlugins>
+
+                <uiSettings jcr:primaryType="nt:unstructured">
+                    <cui jcr:primaryType="nt:unstructured">
+                        <inline
+                                jcr:primaryType="nt:unstructured"
+                                toolbar="[format#bold,format#italic,format#underline]">
+                        </inline>
+                        <dialogFullScreen
+                                jcr:primaryType="nt:unstructured"
+                                toolbar="[format#bold,format#italic,format#underline]">
+                        </dialogFullScreen>
+                    </cui>
+                </uiSettings>
+            </text>
+        </items>
+    </content>
+</jcr:root>

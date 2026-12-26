@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/mysitecs" mode="merge"/>
+    <filter root="/content/mysitecs" mode="merge"/>
+    <filter root="/content/dam/mysitecs" mode="merge">
+        <exclude pattern="/content/dam/mysitecs(/.*)?"/>
+        <include pattern="/content/dam/mysitecs/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/mysitecs/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/mysitecs" mode="merge"/>
+</workspaceFilter>

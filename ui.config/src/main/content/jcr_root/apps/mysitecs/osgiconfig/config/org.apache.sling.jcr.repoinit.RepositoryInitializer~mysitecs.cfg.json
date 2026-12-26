@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/mysitecs",
+        "create path (nt:unstructured) /content/dam/mysitecs/jcr:content",
+        "set properties on /content/dam/mysitecs/jcr:content\n  set cq:conf{String} to /conf/mysitecs\n  set jcr:title{String} to \"My Site as Cloud Service Project\"\nend"
+    ]
+}
